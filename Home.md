@@ -29,7 +29,7 @@
    * Stop the container
      `docker kill nuttyoctopus/exampleapp`
 
-3. Deploy docker image to kubernetes
+3. <a name="deploykubernetes" Deploy docker image to kubernetes </a>
    * Create deployment.yml file
    * Create kubernetes service, master, and nodes based of yml file <br />
      `kubectl create -f deployment.yml`
