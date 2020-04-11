@@ -27,9 +27,13 @@
 
 ## Scale Commands
 
+## Exec Commands
 | Command | Description | Example |
 | --- | --- | --- |
 | kubectl exec -ti <my_pod_name> bash | Open a console on the first container inside the my_pod_name |
 
-
+## Describe Commands
+| Command | Description | Example |
+| --- | --- | --- |
+| kubectl describe node <insert-node-name-here> | Node status and other details about a node can be displayed using the following command |
 
