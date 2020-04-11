@@ -7,15 +7,15 @@ Welcome to the kubernetes wiki!
 # Steps
 
 1. Create hello world node express app
-   * Create package.json
+   * Create package.json<br/>
      `npm i`
-   * install node express
+   * install node express<br/>
      `npm i express --save`
    * create index.js file that runs hello world
-   * start the app and test
-     `npm start`
+   * start the app and test<br/>
+     `npm start`</br>
      `localhost:8080`
-   * Stop the app
+   * Stop the app<br/>
       `Ctl-c`
    
 2. Create a docker image of node express app
