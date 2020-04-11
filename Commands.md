@@ -16,5 +16,11 @@
 
 | Command | Description | Example |
 | --- | --- | --- |
-| kubectl delete services \<service_name\> | Delete service |
+| kubectl delete services <service_name> | Delete service |
 | kubectl delete deployment <deployment_name> | Deletes deployment |
+
+## Scale Commands
+
+| Command | Description | Example |
+| --- | --- | --- |
+| kubectl scale --replicas=0 deployment/<deployment_name> | Scales pods to 0 |
