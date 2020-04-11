@@ -44,7 +44,7 @@ Welcome to the kubernetes wiki!
    * Remove the Kubernetes cluster
      * Remove the service <br />
        `kubectl get services`<br/>
-       `kubectl delete services /<service_name/>`
+       `kubectl delete services \<service_name\>`
      * Remove deployment<br />
        `kubectl get deployment` <br />
-       `kubectl delete deployment /<deployment name/>`
+       `kubectl delete deployment \<deployment name\>`
