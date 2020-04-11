@@ -47,4 +47,4 @@ Welcome to the kubernetes wiki!
        `kubectl delete services <service_name>`
      * Remove deployment<br />
        `kubectl get deployment` <br />
-       `kubectl delete deployment <deployment name>`
+       `kubectl delete deployment <deployment_name>`
