@@ -2,7 +2,7 @@
 
 | Command | Description | Example |
 | --- | --- | --- |
-| kubectl create -f deployment.yml  | Creates a kube |
+| kubectl create -f deployment.yml  | Creates resources defined in the yml file |
 
 ## Get Commands
 
