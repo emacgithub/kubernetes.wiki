@@ -29,7 +29,7 @@
 
 | Command | Description | Example |
 | --- | --- | --- |
-| kubectl exec -ti my_pod_name bash | Open a console on the first container inside the my_pod_name |
+| kubectl exec -ti <my_pod_name> bash | Open a console on the first container inside the my_pod_name |
 
 
 
