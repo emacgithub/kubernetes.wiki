@@ -37,3 +37,10 @@
 | --- | --- | --- |
 | kubectl describe node <insert-node-name-here> | Node status and other details about a node can be displayed using the following command |
 
+## Log Commands
+| Command | Description | Example |
+| --- | --- | --- |
+| kubectl log <pod_name> | print the logs from a container in a pod |
+
+
+
