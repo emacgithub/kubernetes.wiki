@@ -40,7 +40,7 @@
 ## Log Commands
 | Command | Description | Example |
 | --- | --- | --- |
-| kubectl log <pod_name> | print the logs from a container in a pod |
+| kubectl logs <pod_name> | print the logs from a container in a pod |
 
 
 
