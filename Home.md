@@ -29,6 +29,22 @@ Welcome to the kubernetes wiki!
 
 3. Deploy docker image to kubernetes
    * Create deployment.yml file
-   * Create kubernetes service, master, and nodes based of yml file
-   * Test Kubernetes cluster
-   * Stop the Kubernetes cluster
+   * Create kubernetes service, master, and nodes based of yml file <br />
+     `kubectl create -f deployment.yml`
+   * Check the number of pods running<br />
+     `kubectl get pods`
+   * Check the service is running<br/>
+     `kubectl get service`
+   * Check the deployment is running<br/>
+     `kubectl get rs`
+   * Test Kubernetes cluster <br />
+     `localhost:8081`
+   * Scale down to zero to turn of Kubernetes cluster <br/>
+     `kubectl scale --replicas=0 deployment/myappdeployment`
+   * Remove the Kubernetes cluster
+     * Remove the service <br />
+       `kubectl get services`<br/>
+       `kubectl delete services /<service_name/>`
+     * Remove deployment<br />
+       `kubectl get deployment` <br />
+       `kubectl delete deployment /<deployment name/>`
