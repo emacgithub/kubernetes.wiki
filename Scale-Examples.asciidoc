@@ -1,4 +1,4 @@
-  `# Scale a replicaset named 'foo' to 3.
+  # Scale a replicaset named 'foo' to 3.
   kubectl scale --replicas=3 rs/foo
 
   # Scale a resource identified by type and name specified in "foo.yaml" to 3.
@@ -11,4 +11,4 @@
   kubectl scale --replicas=5 rc/foo rc/bar rc/baz
 
   # Scale statefulset named 'web' to 3.
-  kubectl scale --replicas=3 statefulset/web`
+  kubectl scale --replicas=3 statefulset/web
