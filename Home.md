@@ -2,6 +2,7 @@
 1. [Video on this code](https://www.youtube.com/watch?v=1xo-0gCVhTU)
 2. [Dockerize Node Express](https://nodejs.org/en/docs/guides/nodejs-docker-webapp/)
 3. [How to delete Kubernetes deployment](https://www.youtube.com/watch?v=2yMf_fkHQYw)
+4. [Kubernetes Concepts](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
 
 ## Deploy a docker image of node express to a kubernetes cluster
 
