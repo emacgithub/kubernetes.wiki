@@ -41,5 +41,11 @@
 | --- | --- | --- |
 | kubectl logs <pod_name> | print the logs from a container in a pod |
 
+## Apply Commands
+| Command | Description | Example |
+| --- | --- | --- |
+| kubectl apply -f <deployment_file> | Updates changes deployment based on changes | Change replicas from 5 to 3 will scale pods from 5 to 3 |
+
+
 
 
