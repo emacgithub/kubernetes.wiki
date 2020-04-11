@@ -4,6 +4,7 @@
 3. [How to delete Kubernetes deployment](https://www.youtube.com/watch?v=2yMf_fkHQYw)
 4. [Kubernetes Concepts](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
 5. [Kubernetes on Docker Desktop](https://www.youtube.com/watch?v=jWupQjdjLN0&t=151s)
+6. [Installing Node Express](https://expressjs.com/en/starter/installing.html)
 
 ## Deploy a docker image of node express to a kubernetes cluster
 
