@@ -1,4 +1,4 @@
-  https://stackoverflow.com/questions/54821044/how-to-stop-pause-a-pod-in-kubernetes[Source]
+
   # Scale a replicaset named 'foo' to 3.
   kubectl scale --replicas=3 rs/foo
 
