@@ -5,6 +5,7 @@
 4. [Kubernetes Concepts](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
 5. [Kubernetes on Docker Desktop](https://www.youtube.com/watch?v=jWupQjdjLN0&t=151s)
 6. [Installing Node Express](https://expressjs.com/en/starter/installing.html)
+7. [Kubernetes in 5 minutes](https://www.youtube.com/watch?v=PH-2FfFD2PU)
 
 ## Deploy a docker image of node express to a kubernetes cluster
 
