@@ -20,9 +20,12 @@ Welcome to the kubernetes wiki!
    
 2. Create a docker image of node express app
    * Create Dockerfile that copies node express into the docker image
-   * Create Docker Image
-   * Create Docker Container and Test
+   * Create Docker Image<br/>
+     `docker build . -t nuttyoctopus/exampleapp`
+   * Create Docker Container and Test<br/>
+     `docker run -p 8080:8080 nuttyoctopus/exampleapp`
    * Stop the container
+     `docker kill nuttyoctopus/exampleapp`
 
 3. Deploy docker image to kubernetes
    * Create deployment.yml file
