@@ -13,7 +13,7 @@ Welcome to the kubernetes wiki!
      `npm i express --save`
    * create index.js file that runs hello world
    * start the app and test<br/>
-     `npm start`</br>
+     `npm start`<br/>
      `localhost:8080`
    * Stop the app<br/>
       `Ctl-c`
