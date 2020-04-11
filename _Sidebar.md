@@ -1,0 +1,1 @@
+[Source Material](https://stackoverflow.com/questions/54821044/how-to-stop-pause-a-pod-in-kubernetes)
