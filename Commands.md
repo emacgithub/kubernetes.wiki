@@ -25,8 +25,6 @@
 | --- | --- | --- |
 | kubectl scale --replicas=0 deployment/<deployment_name> | Scales pods to 0 |
 
-## Scale Commands
-
 ## Exec Commands
 | Command | Description | Example |
 | --- | --- | --- |
@@ -36,6 +34,7 @@
 | Command | Description | Example |
 | --- | --- | --- |
 | kubectl describe node <insert-node-name-here> | Node status and other details about a node can be displayed using the following command |
+| kubectl describe service <service-name> | Get information about the service  |
 
 ## Log Commands
 | Command | Description | Example |
