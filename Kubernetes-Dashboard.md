@@ -24,4 +24,9 @@
 6. Create a secret key
 * `kubectl get secret $(kubectl get serviceaccount dashboard -o jsonpath="{.secrets[0].name}") -o jsonpath="{.data.token}" | base64 --decode`
 * Save the token in a safe place
+
+7.Verify secret was created
+* `kubectl get secrets`
+
+8. Enter key in the browser dashboard
 * Copy the key and put in the browser dialog for token choice that occured in step 3
