@@ -3,6 +3,7 @@
 | Command | Description | Example |
 | --- | --- | --- |
 | kubectl create -f deployment.yml  | Creates resources defined in the yml file |
+| kubectl create namespace <name_space_name> | creates a namespace |
 
 ## Get Commands
 
