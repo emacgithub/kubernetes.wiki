@@ -1,3 +1,8 @@
+## References
+* [Setting Up Kubernetes Dashboard](https://www.youtube.com/watch?v=aB0TagEzTAw)
+* [Setting Up Kubernetes Dashboard ](https://www.youtube.com/watch?v=RNgjy31gFuI)
+* [Kubernetes Dashboard Github](https://github.com/kubernetes/dashboard)
+
 ## How to setup Kubernetes Dashboard
 
 0. This command starts a proxy to the Kubernetes API server
