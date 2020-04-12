@@ -5,7 +5,7 @@
 
 ## How to setup Kubernetes Dashboard
 
-1. This command starts a proxy to the Kubernetes API server
+1. This command starts a proxy to the Kubernetes API server to allow us to run the dashboard
 * `kubectl proxy'
 
 2. Get Kubernetes Dashboard
