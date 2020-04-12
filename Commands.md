@@ -18,13 +18,6 @@
 | kubectl get pods -n \<name-space\> | gets all the pods in the specified namespace |
 | kubectl get pods -A | gets all the pods from all the namespaces |
 
-## Describe Commands
-| Command | Description | Example |
-| --- | --- | --- |
-| kubectl describe nodes <node_name> | kubectl get nodes will show you the nodes you can describe |
-| kubectl describe secrets <secret_name> | give you the token for the secret |
-| kubectl describe namespaces <name_space> | kubectl get namespaces gives you the namespaces to choose |
-
 ## Delete Commands
 
 | Command | Description | Example |
@@ -46,10 +39,13 @@
 ## Describe Commands
 | Command | Description | Example |
 | --- | --- | --- |
-| kubectl describe node <insert-node-name-here> | Node status and other details about a node can be displayed using the following command |
+| kubectl describe nodes <insert-node-name-here> | Node status and other details about a node can be displayed using the following command |
 | kubectl describe service <service-name> | Get information about the service  |
 | kubectl describe pod <pod_name> | describes details about the pod |
 | kubectl describe deployment <deployment_name> | describes deployment |
+| kubectl describe nodes <node_name> | kubectl get nodes will show you the nodes you can describe |
+| kubectl describe secrets <secret_name> | give you the token for the secret |
+| kubectl describe namespaces <name_space> | kubectl get namespaces gives you the namespaces to choose |
 
 ## Log Commands
 | Command | Description | Example |
