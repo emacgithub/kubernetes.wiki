@@ -9,11 +9,11 @@
 | Command | Description | Example |
 | --- | --- | --- |
 | kubectl get nodes | To view the nodes in the cluster | 
-| kubectl get deployments | To list your deployments in the default namespace | -A all namespaces. -n specific namespace |
-| kubectl get services | List running services in the default namespace |
-| kubectl get secrets | shows all the secret tokens created in the default namespace |
+| kubectl get deployments | To list your deployments in the default namespace | -A all namespaces. <br/> -n specific namespace |
+| kubectl get services | List running services in the default namespace | -A all namespaces. <br/> -n specific namespace |
+| kubectl get secrets | shows all the secret tokens created in the default namespace | -A all namespaces. <br/> -n specific namespace |
 | kubectl get namespaces | display all namespaces |
-| kubectl get pods | displays all the pods in the default namespace |
+| kubectl get pods | displays all the pods in the default namespace | -A all namespaces. <br/> -n specific namespace |
 | kubectl get pods -n <name-space> | gets all the pods in the specified namespace |
 | kubectl get pods -A | gets all the pods from all the namespaces |
 
