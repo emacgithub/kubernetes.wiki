@@ -6,7 +6,7 @@
 
 ## Get Commands
 
-| Command | Description | Example |
+| Command | Description |  Example  |
 | --- | --- | --- |
 | kubectl get nodes | To view the nodes in the cluster | 
 | kubectl get deployments | To list your deployments in the default namespace | -A all namespaces<br/> -n namespace |
