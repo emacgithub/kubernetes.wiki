@@ -39,7 +39,7 @@
 ## Describe Commands
 | Command | Description | Example |
 | --- | --- | --- |
-| kubectl describe service <service-name> | Get information about the service  |
+| kubectl describe service \<service-name\> | Get information about the service  |
 | kubectl describe pod <pod_name> | describes details about the pod |
 | kubectl describe deployment <deployment_name> | describes deployment |
 | kubectl describe nodes <node_name> | kubectl get nodes will show you the nodes you can describe |
