@@ -39,7 +39,6 @@
 ## Describe Commands
 | Command | Description | Example |
 | --- | --- | --- |
-| kubectl describe nodes <insert-node-name-here> | Node status and other details about a node can be displayed using the following command |
 | kubectl describe service <service-name> | Get information about the service  |
 | kubectl describe pod <pod_name> | describes details about the pod |
 | kubectl describe deployment <deployment_name> | describes deployment |
