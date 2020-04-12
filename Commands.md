@@ -11,7 +11,8 @@
 | kubectl get nodes | To view the nodes in the cluster |
 | kubectl get deployments | To list your deployments |
 | kubectl get services | List running services |
-| kubectl get secrets | shows all the secret tokens created
+| kubectl get secrets | shows all the secret tokens created |
+| kubectl get namespaces | display all namespaces |
 
 ## Delete Commands
 
