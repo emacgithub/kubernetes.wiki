@@ -12,7 +12,7 @@
 
 1. Create hello world node express app
    * Create package.json<br/>
-     `npm i`
+     `npm init`
    * install node express<br/>
      `npm i express --save`
    * create index.js file that runs hello world
