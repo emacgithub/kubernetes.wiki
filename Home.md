@@ -24,6 +24,7 @@
    
 2. Create a docker image of node express app
    * Create Dockerfile that copies node express into the docker image
+   * Create a .dockerignore file and put node_modules in it so it doesn't copy it into the image since npm install will create it
    * Create Docker Image<br/>
      `docker build . -t nuttyoctopus/exampleapp`
    * Create Docker Container and Test<br/>
